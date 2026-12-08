@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "awazseeker"
+version = "1.0.0"
+description = "Urdu, Hindi and Punjabi transcripts and subtitles in Roman script — local, dependency-free transliteration core with an optional Whisper backend"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "CyberBoy50" }]
+keywords = ["urdu", "hindi", "punjabi", "roman-urdu", "transliteration",
+            "subtitles", "captions", "whisper", "speech-to-text"]
+
+[project.scripts]
+awazseeker = "awazseeker.cli:main"
+
+[project.optional-dependencies]
+stt = ["faster-whisper"]
+
+[tool.setuptools]
+packages = ["awazseeker"]
